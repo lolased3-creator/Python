@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Server | Anti-Cheat System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Верхнее меню -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <!-- Текстовый логотип в стиле Майнкрафта -->
+            <div class="mc-logo">
+                <span class="mc-block"></span> MINECRAFT
+            </div>
+            <span class="nav-title">Anti-Cheat</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">Главная</a>
+            <a href="#">Правила</a>
+            <a href="#">Поддержка</a>
+        </div>
+    </nav>
+
+    <!-- Главный баннер -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Официальная проверка на читы</h1>
+            <p>Для доступа к нашему серверу Minecraft необходимо подтвердить чистоту вашего клиента. Запустите наш сканер, чтобы мы могли убедиться в отсутствии запрещенного ПО.</p>
+            
+            <a href="/download" class="btn-primary">Скачать сканер</a>
+            
+            <!-- Предупреждение про антивирус -->
+            <p class="hero-note">⚠️ <strong>Внимание:</strong> Если антивирус блокирует файл, добавьте его в исключения. Это ложное срабатывание из-за защиты кода.</p>
+            <p class="version-note">Версия 2.4.1 • Windows 10/11</p>
+        </div>
+    </header>
+
+    <!-- Блок с шагами -->
+    <section class="steps-section">
+        <div class="container">
+            <h2>Как это работает?</h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-icon">📥</div>
+                    <h3>1. Скачайте</h3>
+                    <p>Загрузите ZIP-архив с нашего официального сайта.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">⚙️</div>
+                    <h3>2. Распакуйте</h3>
+                    <p>Извлеките файл <code>Zenin1.1.0.exe</code> из архива.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">🛡️</div>
+                    <h3>3. Запустите</h3>
+                    <p>Откройте .exe файл и дождитесь окончания проверки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Блок поддержки -->
+    <section class="support-section">
+        <div class="container">
+            <div class="support-box">
+                <h3>Нужна помощь?</h3>
+                <p>Если у вас возникли проблемы с запуском сканера, обратитесь в нашу службу поддержки.</p>
+                <div class="support-contacts">
+                    <span>Discord: <strong>ServerName#0001</strong></span>
+                    <span>Telegram: <strong>@server_support</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Minecraft Server. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
