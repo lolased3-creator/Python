@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Меню --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #1a1a1a;
+    border-bottom: 2px solid #333;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Текстовый логотип */
+.mc-logo {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 18px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-shadow: 2px 2px 0 #000;
+}
+
+.mc-block {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background-color: #55ff55;
+    border: 2px solid #2a7a2a;
+    /* Делаем вид, что это травяной блок */
+    background-image: linear-gradient(135deg, #55ff55 25%, transparent 25%, transparent 50%, #55ff55 50%, #55ff55 75%, transparent 75%, transparent);
+    background-size: 8px 8px;
+}
+
+.nav-title {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    color: #55ff55;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #55ff55;
+}
+
+/* --- Главный баннер --- */
+.hero {
+    background: linear-gradient(135deg, rgba(20, 20, 20, 0.9), rgba(10, 10, 10, 0.95)), 
+                url('https://images.unsplash.com/photo-1607513746994-51f730a44832?q=80&w=1920&auto=format&fit=crop') center/cover;
+    padding: 100px 20px;
+    text-align: center;
+    border-bottom: 4px solid #55ff55;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    text-shadow: 3px 3px 0 #000;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #55ff55;
+    color: #000;
+    padding: 20px 50px;
+    font-size: 16px;
+    font-weight: 800;
+    text-decoration: none;
+    border: 3px solid #2a7a2a;
+    border-radius: 4px;
+    box-shadow: 4px 4px 0 #1a4a1a;
+    transition: all 0.1s;
+}
+
+.btn-primary:hover {
+    background: #77ff77;
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 #1a4a1a;
+}
+
+.hero-note {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(255, 170, 0, 0.1);
+    border: 1px solid #ffaa00;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #ffcc00;
+    display: inline-block;
+}
+
+.version-note {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+/* --- Шаги --- */
+.steps-section {
+    padding: 80px 0;
+    background: #181818;
+}
+
+.steps-section h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 50px;
+    color: #fff;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.step-card {
+    background: #222;
+    padding: 40px 20px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #333;
+    transition: transform 0.2s;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    border-color: #55ff55;
+}
+
+.step-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    font-size: 18px;
+    color: #55ff55;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+.step-card code {
+    background: #333;
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #fff;
+    font-family: monospace;
+}
+
+/* --- Поддержка --- */
+.support-section {
+    padding: 60px 0;
+    background: #121212;
+}
+
+.support-box {
+    background: #1a1a1a;
+    border-left: 4px solid #3b82f6;
+    padding: 30px;
+    border-radius: 4px;
+}
+
+.support-box h3 {
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.support-box p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.support-contacts {
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.support-contacts strong {
+    color: #55ff55;
+}
+
+/* --- Футер --- */
+footer {
+    background: #0a0a0a;
+    padding: 30px 0;
+    border-top: 1px solid #222;
+    text-align: center;
+}
+
+.footer-content p {
+    font-size: 12px;
+    color: #666;
+  }
